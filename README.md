@@ -3,7 +3,7 @@
 
 Email : premierckim@gmail.com </br>
 Github : https://github.com/my0614 </br>
-Portfolio : https://portfolio-my0614s-projects.vercel.app
+Portfolio : https://www.mykim.site/
 
 ## ABOUT👋
 
